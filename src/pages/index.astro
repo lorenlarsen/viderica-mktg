@@ -1,0 +1,1609 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { 
+  Compass, Sparkles, ArrowRight, Play, CheckCircle2, Menu, 
+  Target, Database, Users, TrendingUp, MessageSquare, Rocket, 
+  Calendar, BarChart3, Lightbulb, Shield, Zap 
+} from 'lucide-astro';
+---
+
+<Layout title="Viderica — Build Your Startup With Clarity">
+  <!-- Navigation -->
+  <nav class="nav glass">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="#" class="nav-logo">
+          <div class="nav-logo-icon">
+            <Compass size={20} />
+          </div>
+          <span class="nav-logo-text font-display">Viderica</span>
+        </a>
+        
+        <div class="nav-links">
+          <a href="#how-it-works">How it works</a>
+          <a href="#features">Features</a>
+          <a href="#for-whom">Who it's for</a>
+          <a href="#cta" class="btn-primary" style="padding: 0.625rem 1.25rem;">Get Early Access</a>
+        </div>
+        
+        <button class="mobile-menu-btn" aria-label="Toggle menu" id="menu-toggle">
+          <Menu size={20} />
+        </button>
+      </div>
+    </div>
+    
+    <div class="mobile-menu glass" id="mobile-menu">
+      <a href="#how-it-works">How it works</a>
+      <a href="#features">Features</a>
+      <a href="#for-whom">Who it's for</a>
+      <a href="#cta" class="btn-primary" style="text-align: center; margin-top: 0.5rem;">Get Early Access</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero hero-gradient">
+    <div class="line-pattern hero-pattern"></div>
+    <div class="hero-decor hero-decor-1 float"></div>
+    <div class="hero-decor hero-decor-2 float-delay"></div>
+    
+    <div class="container">
+      <div class="hero-content">
+        <div>
+          <div class="hero-badge">
+            <Sparkles size={16} />
+            <span>Now in private beta</span>
+          </div>
+          
+          <h1 class="font-display">
+            Stop flying blind.<br>
+            <span class="gradient-text">Build with clarity.</span>
+          </h1>
+          
+          <p class="hero-text">
+            Viderica turns startup chaos into a strategic game. Connect your real data, 
+            get guidance from AI advisors who know your numbers, and complete quests 
+            that actually move the needle.
+          </p>
+          
+          <div class="hero-buttons">
+            <a href="#cta" class="btn-primary">
+              Request Early Access
+              <ArrowRight size={16} />
+            </a>
+            <button class="btn-secondary">
+              <Play size={16} />
+              Watch Demo
+            </button>
+          </div>
+          
+          <div class="hero-checks">
+            <span>
+              <CheckCircle2 size={16} />
+              Free during beta
+            </span>
+            <span>
+              <CheckCircle2 size={16} />
+              No credit card required
+            </span>
+          </div>
+        </div>
+        
+        <!-- App Preview -->
+        <div class="app-preview">
+          <div class="app-preview-glow"></div>
+          <div class="app-preview-card">
+            <div class="app-preview-inner">
+              <div class="app-preview-header">
+                <div class="app-preview-dot red"></div>
+                <div class="app-preview-dot yellow"></div>
+                <div class="app-preview-dot green"></div>
+                <span class="app-preview-url">viderica.com/dashboard</span>
+              </div>
+              
+              <div class="app-preview-content">
+                <div class="app-preview-stats">
+                  <div>
+                    <p class="app-preview-stats-label">Company Health</p>
+                    <p class="app-preview-stats-value">78<span>/100</span></p>
+                  </div>
+                  <div class="app-preview-ring"></div>
+                </div>
+                
+                <div class="app-preview-item">
+                  <div class="app-preview-item-icon amber">
+                    <Target size={20} />
+                  </div>
+                  <div class="app-preview-item-text">
+                    <h4>Active Quest</h4>
+                    <p>Validate Product-Market Fit</p>
+                  </div>
+                  <span class="app-preview-item-status">60%</span>
+                </div>
+                
+                <div class="app-preview-item">
+                  <div class="app-preview-item-icon blue">
+                    <MessageSquare size={20} />
+                  </div>
+                  <div class="app-preview-item-text">
+                    <h4>Strategy Advisor</h4>
+                    <p>2 new insights available</p>
+                  </div>
+                  <div class="app-preview-item-dot"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pain Point Section -->
+  <section class="pain-section">
+    <div class="mesh-bg pain-bg"></div>
+    <div class="container">
+      <p class="pain-quote">
+        "Every startup feels like you're making it up as you go.
+        <strong>Because you are.</strong>
+        <br><br>
+        There's no playbook—until now."
+      </p>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section id="how-it-works" class="section">
+    <div class="container">
+      <p class="section-label">How it works</p>
+      <h2 class="section-title font-display">
+        Your startup. <span class="gradient-text">Your playbook.</span>
+      </h2>
+      <p class="section-subtitle">
+        Viderica adapts to your actual situation—not generic startup advice, but strategic guidance based on your real numbers.
+      </p>
+      
+      <div class="steps-grid">
+        <div class="step-card card-hover">
+          <span class="step-number">01</span>
+          <div class="step-icon">
+            <Database size={28} />
+          </div>
+          <h3 class="font-display">Connect Your Data</h3>
+          <p>Import your metrics from Google Sheets or CSV. Revenue, users, burn rate—the numbers that matter.</p>
+        </div>
+        
+        <div class="step-card card-hover">
+          <span class="step-number">02</span>
+          <div class="step-icon">
+            <Users size={28} />
+          </div>
+          <h3 class="font-display">Meet Your Advisors</h3>
+          <p>AI mentors with distinct expertise: strategy, technical, growth, fundraising, and operations.</p>
+        </div>
+        
+        <div class="step-card card-hover">
+          <span class="step-number">03</span>
+          <div class="step-icon">
+            <Target size={28} />
+          </div>
+          <h3 class="font-display">Complete Quests</h3>
+          <p>Structured missions tailored to your stage. Each one moves you closer to real milestones.</p>
+        </div>
+        
+        <div class="step-card card-hover">
+          <span class="step-number">04</span>
+          <div class="step-icon">
+            <TrendingUp size={28} />
+          </div>
+          <h3 class="font-display">Level Up</h3>
+          <p>Track progress, spot obstacles early, and watch your startup story unfold on a living timeline.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI Advisors Section -->
+  <section class="advisors-section">
+    <div class="mesh-bg advisors-bg"></div>
+    <div class="container">
+      <div class="advisors-grid">
+        <div>
+          <p class="section-label" style="color: var(--amber-500); text-align: left;">AI Advisors</p>
+          <h2 class="section-title font-display" style="text-align: left;">
+            A board of experts.<br>
+            <span style="color: var(--amber-500);">Available 24/7.</span>
+          </h2>
+          <p class="advisors-text">
+            Each advisor brings a distinct perspective—strategy, technical, growth, fundraising, or operations. 
+            They know your company data and give contextual guidance, not generic platitudes.
+          </p>
+          
+          <div class="advisor-list">
+            <button class="advisor-btn active" data-advisor="0">
+              <div class="advisor-btn-icon">
+                <Target size={24} />
+              </div>
+              <div>
+                <h4>Strategy Advisor</h4>
+                <p>Market positioning & competitive advantage</p>
+              </div>
+            </button>
+            
+            <button class="advisor-btn" data-advisor="1">
+              <div class="advisor-btn-icon">
+                <Database size={24} />
+              </div>
+              <div>
+                <h4>Technical Advisor</h4>
+                <p>Architecture decisions & technical roadmap</p>
+              </div>
+            </button>
+            
+            <button class="advisor-btn" data-advisor="2">
+              <div class="advisor-btn-icon">
+                <TrendingUp size={24} />
+              </div>
+              <div>
+                <h4>Growth Advisor</h4>
+                <p>Acquisition channels & scaling tactics</p>
+              </div>
+            </button>
+            
+            <button class="advisor-btn" data-advisor="3">
+              <div class="advisor-btn-icon">
+                <Rocket size={24} />
+              </div>
+              <div>
+                <h4>Fundraising Advisor</h4>
+                <p>Pitch strategy & investor relations</p>
+              </div>
+            </button>
+            
+            <button class="advisor-btn" data-advisor="4">
+              <div class="advisor-btn-icon">
+                <Calendar size={24} />
+              </div>
+              <div>
+                <h4>Operations Advisor</h4>
+                <p>Team building & process optimization</p>
+              </div>
+            </button>
+          </div>
+        </div>
+        
+        <!-- Chat Preview -->
+        <div class="chat-preview">
+          <div class="chat-preview-glow"></div>
+          <div class="chat-preview-card">
+            <div class="chat-preview-header">
+              <div class="chat-preview-header-icon">
+                <Target size={20} />
+              </div>
+              <div>
+                <h4>Strategy Advisor</h4>
+                <p class="status">
+                  <span class="status-dot"></span>
+                  Online
+                </p>
+              </div>
+            </div>
+            
+            <div class="chat-messages">
+              <div class="chat-message user">
+                Our MRR dropped 15% last month. What should we focus on?
+              </div>
+              
+              <div class="chat-message assistant">
+                Looking at your data, I see the drop correlates with your 3 largest customers reducing usage. Before we panic about acquisition, let's focus on retention...
+                <br><br>
+                I'd recommend starting the <span class="highlight">"Customer Health Check"</span> quest. It'll help you identify at-risk accounts before they churn.
+              </div>
+              
+              <div class="chat-footer">
+                <Sparkles size={12} />
+                Based on your connected data
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="section">
+    <div class="container">
+      <p class="section-label">Features</p>
+      <h2 class="section-title font-display">
+        Everything you need.<br>
+        <span class="gradient-text">Nothing you don't.</span>
+      </h2>
+      
+      <div class="features-grid">
+        <div class="feature-card card-hover">
+          <div class="feature-icon">
+            <Target size={24} />
+          </div>
+          <h3 class="font-display">Structured Quests</h3>
+          <p>Step-by-step missions for real startup milestones—PMF validation, MVP building, fundraising, scaling.</p>
+        </div>
+        
+        <div class="feature-card card-hover">
+          <div class="feature-icon">
+            <BarChart3 size={24} />
+          </div>
+          <h3 class="font-display">Live Health Metrics</h3>
+          <p>Connect your data and see your company health score. Spot obstacles before they become crises.</p>
+        </div>
+        
+        <div class="feature-card card-hover">
+          <div class="feature-icon">
+            <Users size={24} />
+          </div>
+          <h3 class="font-display">Team Collaboration</h3>
+          <p>Invite teammates, assign advisors, share history. Everyone stays aligned without endless syncs.</p>
+        </div>
+        
+        <div class="feature-card card-hover">
+          <div class="feature-icon">
+            <Lightbulb size={24} />
+          </div>
+          <h3 class="font-display">Contextual Guidance</h3>
+          <p>AI advisors that know YOUR numbers give advice based on your actual situation, not generic tips.</p>
+        </div>
+        
+        <div class="feature-card card-hover">
+          <div class="feature-icon">
+            <Calendar size={24} />
+          </div>
+          <h3 class="font-display">Living Timeline</h3>
+          <p>Watch your startup story unfold. Events, decisions, and milestones—all in one place.</p>
+        </div>
+        
+        <div class="feature-card card-hover">
+          <div class="feature-icon">
+            <Shield size={24} />
+          </div>
+          <h3 class="font-display">Your Data, Protected</h3>
+          <p>Enterprise-grade security. Your numbers stay private and are never used to train AI models.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Who It's For Section -->
+  <section id="for-whom" class="personas-section">
+    <div class="container">
+      <p class="section-label">Who it's for</p>
+      <h2 class="section-title font-display">
+        Built for builders.<br>
+        <span class="gradient-text">At every stage.</span>
+      </h2>
+      
+      <div class="personas-grid">
+        <div class="persona-card card-hover">
+          <div class="persona-bar amber"></div>
+          <h3 class="font-display">Founding Teams</h3>
+          <p class="persona-subtitle">Pre-seed to Series A</p>
+          <ul class="persona-list">
+            <li>
+              <CheckCircle2 size={20} />
+              <span>Navigate the chaos with structure</span>
+            </li>
+            <li>
+              <CheckCircle2 size={20} />
+              <span>Align your team on priorities</span>
+            </li>
+            <li>
+              <CheckCircle2 size={20} />
+              <span>Make data-driven decisions faster</span>
+            </li>
+            <li>
+              <CheckCircle2 size={20} />
+              <span>Skip the avoidable mistakes</span>
+            </li>
+          </ul>
+        </div>
+        
+        <div class="persona-card card-hover">
+          <div class="persona-bar blue"></div>
+          <h3 class="font-display">Accelerators & Incubators</h3>
+          <p class="persona-subtitle">Program operators</p>
+          <ul class="persona-list">
+            <li>
+              <CheckCircle2 size={20} />
+              <span>Structured curriculum for cohorts</span>
+            </li>
+            <li>
+              <CheckCircle2 size={20} />
+              <span>Track portfolio company progress</span>
+            </li>
+            <li>
+              <CheckCircle2 size={20} />
+              <span>Standardized mentorship framework</span>
+            </li>
+            <li>
+              <CheckCircle2 size={20} />
+              <span>Data-driven program outcomes</span>
+            </li>
+          </ul>
+        </div>
+        
+        <div class="persona-card card-hover">
+          <div class="persona-bar emerald"></div>
+          <h3 class="font-display">Corporate Innovation</h3>
+          <p class="persona-subtitle">Internal ventures</p>
+          <ul class="persona-list">
+            <li>
+              <CheckCircle2 size={20} />
+              <span>Startup methodology for enterprises</span>
+            </li>
+            <li>
+              <CheckCircle2 size={20} />
+              <span>Clear milestones and governance</span>
+            </li>
+            <li>
+              <CheckCircle2 size={20} />
+              <span>Reduce internal politics</span>
+            </li>
+            <li>
+              <CheckCircle2 size={20} />
+              <span>Prove value with metrics</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section id="cta" class="cta-section hero-gradient">
+    <div class="line-pattern cta-pattern"></div>
+    
+    <div class="container">
+      <div class="cta-content">
+        <div class="cta-badge">
+          <Zap size={16} />
+          <span>Limited beta spots available</span>
+        </div>
+        
+        <h2 class="font-display">
+          Ready to build<br>
+          <span class="gradient-text">with clarity?</span>
+        </h2>
+        
+        <p class="cta-text">
+          Join the founders who are replacing chaos with strategy. 
+          Get early access and shape the future of Viderica.
+        </p>
+        
+        <form class="cta-form" id="signup-form">
+          <div class="cta-form-inner">
+            <input 
+              type="email" 
+              class="cta-input" 
+              placeholder="you@startup.com" 
+              required
+              aria-label="Email address"
+            >
+            <button type="submit" class="btn-primary">
+              Get Access
+              <ArrowRight size={16} />
+            </button>
+          </div>
+          <p class="cta-form-note">We'll reach out within 48 hours. No spam, ever.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <div class="footer-logo-icon">
+              <Compass size={20} />
+            </div>
+            <span class="footer-logo-text font-display">Viderica</span>
+          </div>
+          <p class="footer-desc">
+            The gamified platform that turns startup chaos into strategic clarity. 
+            Build with confidence.
+          </p>
+          <div class="footer-socials">
+            <a href="#" class="footer-social" aria-label="Twitter">
+              <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84"/></svg>
+            </a>
+            <a href="#" class="footer-social" aria-label="GitHub">
+              <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"/></svg>
+            </a>
+            <a href="#" class="footer-social" aria-label="LinkedIn">
+              <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" clip-rule="evenodd"/></svg>
+            </a>
+          </div>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="#how-it-works">How it works</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Roadmap</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="mailto:hello@viderica.com">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p class="footer-copyright">© 2024 Viderica. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    document.getElementById('menu-toggle')?.addEventListener('click', () => {
+      document.getElementById('mobile-menu')?.classList.toggle('open');
+    });
+    
+    // Advisor buttons interaction
+    document.querySelectorAll('.advisor-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.advisor-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      });
+    });
+    
+    // Form submission
+    document.getElementById('signup-form')?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const form = e.target as HTMLFormElement;
+      const submitBtn = form.querySelector('button[type="submit"]');
+      if (submitBtn) {
+        const originalHTML = submitBtn.innerHTML;
+        submitBtn.innerHTML = '✓ You\'re in!';
+        setTimeout(() => {
+          submitBtn.innerHTML = originalHTML;
+          form.reset();
+        }, 3000);
+      }
+    });
+    
+    // Smooth scroll for navigation links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const href = this.getAttribute('href');
+        if (href) {
+          const target = document.querySelector(href);
+          if (target) {
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            document.getElementById('mobile-menu')?.classList.remove('open');
+          }
+        }
+      });
+    });
+    
+    // Intersection Observer for scroll animations
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+    
+    document.querySelectorAll('.animate-in').forEach(el => observer.observe(el));
+  </script>
+</Layout>
+
+<style>
+  /* Navigation */
+  .nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 50;
+    border-bottom: 1px solid rgba(10, 22, 40, 0.05);
+  }
+  
+  .nav-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 0;
+  }
+  
+  .nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-decoration: none;
+    color: var(--navy);
+  }
+  
+  .nav-logo-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, var(--amber-500), var(--orange-600));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+  }
+  
+  .nav-logo-text {
+    font-size: 1.25rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+  
+  .nav-links {
+    display: none;
+    align-items: center;
+    gap: 2rem;
+  }
+  
+  .nav-links a {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: rgba(10, 22, 40, 0.7);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  
+  .nav-links a:hover { color: var(--navy); }
+  
+  .mobile-menu-btn {
+    display: flex;
+    padding: 0.5rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    color: var(--navy);
+  }
+  .mobile-menu-btn:hover { background: rgba(10, 22, 40, 0.05); }
+  
+  .mobile-menu {
+    display: none;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem 1.5rem;
+    border-top: 1px solid rgba(10, 22, 40, 0.05);
+  }
+  
+  .mobile-menu.open { display: flex; }
+  
+  .mobile-menu a {
+    font-size: 0.875rem;
+    font-weight: 500;
+    padding: 0.5rem 0;
+    text-decoration: none;
+    color: var(--navy);
+  }
+  
+  @media (min-width: 768px) {
+    .nav-links { display: flex; }
+    .mobile-menu-btn { display: none; }
+  }
+  
+  /* Hero Section */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-top: 5rem;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .hero-pattern {
+    position: absolute;
+    inset: 0;
+    opacity: 0.5;
+  }
+  
+  .hero-content {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 4rem;
+    align-items: center;
+    padding: 5rem 0;
+  }
+  
+  @media (min-width: 1024px) {
+    .hero-content { grid-template-columns: 1fr 1fr; }
+  }
+  
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    background: rgba(10, 22, 40, 0.05);
+    border: 1px solid rgba(10, 22, 40, 0.1);
+    border-radius: 9999px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    margin-bottom: 2rem;
+    color: var(--navy);
+  }
+  
+  .hero-badge :global(svg) { color: var(--amber-500); }
+  
+  .hero h1 {
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+    letter-spacing: -0.02em;
+  }
+  
+  .hero-text {
+    font-size: 1.25rem;
+    color: rgba(10, 22, 40, 0.7);
+    max-width: 36rem;
+    margin-bottom: 2.5rem;
+    line-height: 1.7;
+  }
+  
+  .hero-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 3rem;
+  }
+  
+  @media (min-width: 640px) {
+    .hero-buttons { flex-direction: row; }
+  }
+  
+  .hero-checks {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    font-size: 0.875rem;
+    color: rgba(10, 22, 40, 0.6);
+  }
+  
+  .hero-checks span {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  
+  .hero-checks :global(svg) { color: var(--amber-500); }
+  
+  .hero-decor {
+    position: absolute;
+    pointer-events: none;
+  }
+  
+  .hero-decor-1 {
+    top: 8rem;
+    right: 5rem;
+    width: 16rem;
+    height: 16rem;
+    background: linear-gradient(135deg, rgba(245, 158, 11, 0.2), rgba(234, 88, 12, 0.1));
+    border-radius: 50%;
+    filter: blur(60px);
+  }
+  
+  .hero-decor-2 {
+    bottom: 8rem;
+    left: 2.5rem;
+    width: 24rem;
+    height: 24rem;
+    background: linear-gradient(135deg, rgba(10, 22, 40, 0.05), transparent);
+    border-radius: 50%;
+    filter: blur(60px);
+  }
+  
+  /* App Preview */
+  .app-preview { position: relative; }
+  
+  .app-preview-glow {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(245, 158, 11, 0.2), rgba(234, 88, 12, 0.2));
+    border-radius: 1.5rem;
+    filter: blur(40px);
+    transform: rotate(3deg);
+  }
+  
+  .app-preview-card {
+    position: relative;
+    background: var(--navy);
+    border-radius: 1rem;
+    padding: 4px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  }
+  
+  .app-preview-inner {
+    background: #111827;
+    border-radius: 0.75rem;
+    overflow: hidden;
+  }
+  
+  .app-preview-header {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  
+  .app-preview-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+  }
+  
+  .app-preview-dot.red { background: rgba(239, 68, 68, 0.8); }
+  .app-preview-dot.yellow { background: rgba(234, 179, 8, 0.8); }
+  .app-preview-dot.green { background: rgba(34, 197, 94, 0.8); }
+  
+  .app-preview-url {
+    margin-left: 1rem;
+    font-size: 0.75rem;
+    font-family: monospace;
+    color: rgba(255, 255, 255, 0.4);
+  }
+  
+  .app-preview-content { padding: 1.5rem; }
+  
+  .app-preview-stats {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+  }
+  
+  .app-preview-stats-label {
+    font-size: 0.875rem;
+    color: rgba(255, 255, 255, 0.4);
+  }
+  
+  .app-preview-stats-value {
+    font-size: 2rem;
+    font-weight: 700;
+    color: white;
+  }
+  
+  .app-preview-stats-value span {
+    font-size: 1rem;
+    color: var(--amber-500);
+  }
+  
+  .app-preview-ring {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    border: 4px solid var(--amber-500);
+    border-top-color: transparent;
+    animation: spin 3s linear infinite;
+  }
+  
+  @keyframes spin {
+    to { transform: rotate(360deg); }
+  }
+  
+  .app-preview-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 0.5rem;
+    padding: 0.75rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  .app-preview-item-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+  }
+  
+  .app-preview-item-icon.amber { background: linear-gradient(135deg, var(--amber-500), var(--orange-600)); }
+  .app-preview-item-icon.blue { background: linear-gradient(135deg, #3b82f6, #2563eb); }
+  
+  .app-preview-item-text h4 {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: white;
+  }
+  
+  .app-preview-item-text p {
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.5);
+  }
+  
+  .app-preview-item-status {
+    margin-left: auto;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--amber-500);
+  }
+  
+  .app-preview-item-dot {
+    margin-left: auto;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #4ade80;
+    animation: pulse 2s infinite;
+  }
+  
+  @keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+  }
+  
+  /* Pain Section */
+  .pain-section {
+    padding: 5rem 0;
+    background: var(--navy);
+    color: white;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .pain-bg {
+    position: absolute;
+    inset: 0;
+    opacity: 0.3;
+  }
+  
+  .pain-quote {
+    max-width: 48rem;
+    margin: 0 auto;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+    font-size: clamp(1.125rem, 2.5vw, 1.5rem);
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.8);
+    font-weight: 300;
+  }
+  
+  .pain-quote strong {
+    color: white;
+    font-weight: 500;
+  }
+  
+  /* Section styles */
+  .section {
+    padding: 8rem 0;
+    position: relative;
+  }
+  
+  .section-label {
+    color: var(--amber-600);
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    font-size: 0.875rem;
+    margin-bottom: 1rem;
+    text-align: center;
+  }
+  
+  .section-title {
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 1.5rem;
+    letter-spacing: -0.02em;
+  }
+  
+  .section-subtitle {
+    font-size: 1.25rem;
+    color: rgba(10, 22, 40, 0.6);
+    text-align: center;
+    max-width: 42rem;
+    margin: 0 auto 4rem;
+    line-height: 1.7;
+  }
+  
+  /* Steps Grid */
+  .steps-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  @media (min-width: 768px) {
+    .steps-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  
+  @media (min-width: 1024px) {
+    .steps-grid { grid-template-columns: repeat(4, 1fr); }
+  }
+  
+  .step-card {
+    background: white;
+    border-radius: 1rem;
+    padding: 2rem;
+    border: 1px solid rgba(10, 22, 40, 0.05);
+    position: relative;
+    height: 100%;
+  }
+  
+  .step-number {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    font-family: 'Fraunces', serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: rgba(10, 22, 40, 0.05);
+    transition: color 0.3s;
+  }
+  
+  .step-card:hover .step-number { color: rgba(245, 158, 11, 0.2); }
+  
+  .step-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 0.75rem;
+    background: linear-gradient(135deg, rgba(245, 158, 11, 0.1), rgba(234, 88, 12, 0.1));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+    color: var(--amber-600);
+    transition: all 0.3s;
+  }
+  
+  .step-card:hover .step-icon {
+    background: linear-gradient(135deg, var(--amber-500), var(--orange-600));
+    color: white;
+  }
+  
+  .step-card h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+  }
+  
+  .step-card p {
+    color: rgba(10, 22, 40, 0.6);
+    line-height: 1.6;
+  }
+  
+  /* Advisors Section */
+  .advisors-section {
+    padding: 8rem 0;
+    background: var(--navy);
+    color: white;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .advisors-bg {
+    position: absolute;
+    inset: 0;
+  }
+  
+  .advisors-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 4rem;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+  }
+  
+  @media (min-width: 1024px) {
+    .advisors-grid { grid-template-columns: 1fr 1fr; }
+  }
+  
+  .advisors-text {
+    font-size: 1.25rem;
+    color: rgba(255, 255, 255, 0.6);
+    margin-bottom: 2.5rem;
+    line-height: 1.7;
+  }
+  
+  .advisor-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .advisor-btn {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid transparent;
+    border-radius: 0.75rem;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-align: left;
+    color: white;
+  }
+  
+  .advisor-btn:hover,
+  .advisor-btn.active {
+    background: linear-gradient(135deg, rgba(245, 158, 11, 0.2), rgba(234, 88, 12, 0.2));
+    border-color: rgba(245, 158, 11, 0.3);
+  }
+  
+  .advisor-btn-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 0.5rem;
+    background: rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    transition: all 0.3s;
+  }
+  
+  .advisor-btn.active .advisor-btn-icon {
+    background: linear-gradient(135deg, var(--amber-500), var(--orange-600));
+  }
+  
+  .advisor-btn h4 {
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+  }
+  
+  .advisor-btn p {
+    font-size: 0.875rem;
+    color: rgba(255, 255, 255, 0.5);
+  }
+  
+  /* Chat Preview */
+  .chat-preview { position: relative; }
+  
+  .chat-preview-glow {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(245, 158, 11, 0.1), rgba(234, 88, 12, 0.1));
+    border-radius: 1.5rem;
+    filter: blur(40px);
+  }
+  
+  .chat-preview-card {
+    position: relative;
+    background: #111827;
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  }
+  
+  .chat-preview-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  
+  .chat-preview-header-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 0.5rem;
+    background: linear-gradient(135deg, var(--amber-500), var(--orange-600));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+  }
+  
+  .chat-preview-header h4 {
+    font-weight: 600;
+    color: white;
+  }
+  
+  .chat-preview-header .status {
+    font-size: 0.75rem;
+    color: #4ade80;
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+  }
+  
+  .chat-preview-header .status-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #4ade80;
+  }
+  
+  .chat-messages {
+    padding: 1.5rem;
+    min-height: 300px;
+  }
+  
+  .chat-message {
+    max-width: 80%;
+    padding: 0.75rem 1rem;
+    border-radius: 1rem;
+    margin-bottom: 1rem;
+    font-size: 0.875rem;
+  }
+  
+  .chat-message.user {
+    background: var(--amber-500);
+    color: white;
+    margin-left: auto;
+    border-bottom-right-radius: 0.25rem;
+  }
+  
+  .chat-message.assistant {
+    background: rgba(255, 255, 255, 0.1);
+    color: rgba(255, 255, 255, 0.9);
+    border-bottom-left-radius: 0.25rem;
+  }
+  
+  .chat-message.assistant .highlight {
+    color: var(--amber-500);
+    font-weight: 500;
+  }
+  
+  .chat-footer {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.4);
+    padding-top: 1rem;
+  }
+  
+  /* Features Grid */
+  .features-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  @media (min-width: 768px) {
+    .features-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  
+  @media (min-width: 1024px) {
+    .features-grid { grid-template-columns: repeat(3, 1fr); }
+  }
+  
+  .feature-card {
+    background: white;
+    border-radius: 1rem;
+    padding: 2rem;
+    border: 1px solid rgba(10, 22, 40, 0.05);
+    height: 100%;
+  }
+  
+  .feature-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 0.75rem;
+    background: linear-gradient(135deg, rgba(245, 158, 11, 0.1), rgba(234, 88, 12, 0.1));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+    color: var(--amber-600);
+    transition: all 0.3s;
+  }
+  
+  .feature-card:hover .feature-icon {
+    background: linear-gradient(135deg, var(--amber-500), var(--orange-600));
+    color: white;
+  }
+  
+  .feature-card h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+  }
+  
+  .feature-card p {
+    color: rgba(10, 22, 40, 0.6);
+    line-height: 1.6;
+  }
+  
+  /* Personas Section */
+  .personas-section {
+    padding: 8rem 0;
+    background: linear-gradient(to bottom, var(--surface), white);
+  }
+  
+  .personas-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  @media (min-width: 1024px) {
+    .personas-grid { grid-template-columns: repeat(3, 1fr); }
+  }
+  
+  .persona-card {
+    background: white;
+    border-radius: 1rem;
+    padding: 2rem;
+    border: 1px solid rgba(10, 22, 40, 0.05);
+    height: 100%;
+  }
+  
+  .persona-bar {
+    width: 100%;
+    height: 8px;
+    border-radius: 4px;
+    margin-bottom: 2rem;
+  }
+  
+  .persona-bar.amber { background: linear-gradient(to right, var(--amber-500), var(--orange-600)); }
+  .persona-bar.blue { background: linear-gradient(to right, #3b82f6, #2563eb); }
+  .persona-bar.emerald { background: linear-gradient(to right, #10b981, #059669); }
+  
+  .persona-card h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+  }
+  
+  .persona-subtitle {
+    font-size: 0.875rem;
+    color: rgba(10, 22, 40, 0.5);
+    margin-bottom: 1.5rem;
+  }
+  
+  .persona-list {
+    list-style: none;
+  }
+  
+  .persona-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
+    color: rgba(10, 22, 40, 0.7);
+  }
+  
+  .persona-list :global(svg) {
+    color: var(--amber-500);
+    flex-shrink: 0;
+    margin-top: 0.125rem;
+  }
+  
+  /* CTA Section */
+  .cta-section {
+    padding: 8rem 0;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .cta-pattern {
+    position: absolute;
+    inset: 0;
+    opacity: 0.3;
+  }
+  
+  .cta-content {
+    max-width: 48rem;
+    margin: 0 auto;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+  }
+  
+  .cta-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    background: rgba(10, 22, 40, 0.05);
+    border: 1px solid rgba(10, 22, 40, 0.1);
+    border-radius: 9999px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    margin-bottom: 2rem;
+  }
+  
+  .cta-badge :global(svg) { color: var(--amber-500); }
+  
+  .cta-section h2 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+  }
+  
+  .cta-text {
+    font-size: 1.25rem;
+    color: rgba(10, 22, 40, 0.6);
+    max-width: 36rem;
+    margin: 0 auto 2.5rem;
+    line-height: 1.7;
+  }
+  
+  .cta-form {
+    max-width: 28rem;
+    margin: 0 auto;
+  }
+  
+  .cta-form-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  
+  @media (min-width: 640px) {
+    .cta-form-inner { flex-direction: row; }
+  }
+  
+  .cta-input {
+    flex: 1;
+    padding: 1rem 1.5rem;
+    border: 1px solid rgba(10, 22, 40, 0.1);
+    border-radius: 9999px;
+    background: white;
+    font-size: 1rem;
+    outline: none;
+    transition: all 0.2s;
+  }
+  
+  .cta-input:focus {
+    border-color: var(--amber-500);
+    box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.2);
+  }
+  
+  .cta-form-note {
+    font-size: 0.875rem;
+    color: rgba(10, 22, 40, 0.4);
+    margin-top: 1rem;
+  }
+  
+  /* Footer */
+  .footer {
+    background: var(--navy);
+    color: white;
+    padding: 4rem 0;
+  }
+  
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3rem;
+    margin-bottom: 3rem;
+  }
+  
+  @media (min-width: 768px) {
+    .footer-grid { grid-template-columns: 2fr 1fr 1fr; }
+  }
+  
+  .footer-brand {
+    max-width: 20rem;
+  }
+  
+  .footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  .footer-logo-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, var(--amber-500), var(--orange-600));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+  }
+  
+  .footer-logo-text {
+    font-size: 1.25rem;
+    font-weight: 700;
+  }
+  
+  .footer-desc {
+    color: rgba(255, 255, 255, 0.5);
+    line-height: 1.7;
+    margin-bottom: 1.5rem;
+  }
+  
+  .footer-socials {
+    display: flex;
+    gap: 1rem;
+  }
+  
+  .footer-social {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.05);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    transition: all 0.2s;
+  }
+  
+  .footer-social:hover { background: rgba(255, 255, 255, 0.1); }
+  
+  .footer-links h4 {
+    font-weight: 600;
+    margin-bottom: 1rem;
+  }
+  
+  .footer-links ul {
+    list-style: none;
+  }
+  
+  .footer-links li { margin-bottom: 0.75rem; }
+  
+  .footer-links a {
+    color: rgba(255, 255, 255, 0.5);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  
+  .footer-links a:hover { color: white; }
+  
+  .footer-bottom {
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+  }
+  
+  @media (min-width: 768px) {
+    .footer-bottom { 
+      flex-direction: row; 
+      justify-content: space-between;
+    }
+  }
+  
+  .footer-copyright {
+    font-size: 0.875rem;
+    color: rgba(255, 255, 255, 0.4);
+  }
+  
+  .footer-legal {
+    display: flex;
+    gap: 1.5rem;
+    font-size: 0.875rem;
+  }
+  
+  .footer-legal a {
+    color: rgba(255, 255, 255, 0.4);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  
+  .footer-legal a:hover { color: white; }
+</style>

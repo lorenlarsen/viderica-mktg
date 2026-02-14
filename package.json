@@ -1,0 +1,17 @@
+{
+  "name": "viderica-site",
+  "type": "module",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@astrojs/vercel": "^8.1.4",
+    "astro": "^5.7.10",
+    "lucide-astro": "^0.556.0"
+  }
+}
